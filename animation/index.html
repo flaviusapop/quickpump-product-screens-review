@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickPump animation previews</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 16px; background: #0d0e10; color: #f1f2ec; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 30px 0 4px; color: #dde52d; }
+  p { margin: 4px 0 10px; color: #a9aca3; }
+  .tag { display: inline-block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border: 1px solid #3a3d43; border-radius: 4px; color: #a9aca3; margin-left: 6px; vertical-align: middle; }
+  img { display: block; width: 100%; height: auto; border: 1px solid #2b2e33; border-radius: 6px; background: #000; }
+</style>
+</head>
+<body>
+<main>
+<h1>QuickPump preparing screen</h1>
+<p>Previews of the animation shown while a shake is being made. The animations loop; give each a few seconds to start.</p>
+
+<h2>New: 10-second filling loop <span class="tag">to test on the machine</span></h2>
+<p>30 seconds: the cup fills over 10 seconds, flushes down into the next pour, and repeats; then the ready state. No glow under the bar.</p>
+<img src="vortex-fill10/preview-fill10-noglow-in-context.gif" alt="Ten-second filling loop in the screen layout">
+
+<h2>Vortex, short loop <span class="tag">on the machine</span></h2>
+<p>The 3.8-second loop, yellow bar, no percentage. On the machine it now runs without the glow under the bar.</p>
+<img src="vortex-final/preview-making-in-context.gif" alt="Vortex preparing loop in the screen layout">
+
+<h2>Vortex, drink ready <span class="tag">on the machine</span></h2>
+<img src="vortex-final/preview-ready-in-context.png" alt="Vortex ready state in the screen layout">
+
+<h2>The whole wait with the short loop <span class="tag">simulation</span></h2>
+<p>24 seconds: the loop repeats, the bar runs on its own clock, then the ready state.</p>
+<img src="concept-1-sequence/sequence-yellow-bar.gif" alt="Full wait simulation with the yellow bar">
+
+<h2>The cup fills with the percentage <span class="tag">idea only</span></h2>
+<p>The machine cannot tie a looping file to the percentage.</p>
+<img src="concept-1-sequence/sequence-filling.gif" alt="Simulation in which the cup fills as the percentage rises">
+
+<h2>Ways to tie the bar to the cup</h2>
+<img src="concept-1-sequence/bar-ideas.png" alt="Four progress bar ideas">
+
+<h2>The three first concepts</h2>
+<p>1. Vortex Cutaway (chosen)</p>
+<img src="concept-1/preview-in-context.gif" alt="Concept 1">
+<p>2. The Pump Rig</p>
+<img src="concept-2/preview-in-context.gif" alt="Concept 2">
+<p>3. QP Synthesis Machine</p>
+<img src="concept-3/preview-in-context.gif" alt="Concept 3">
+</main>
+</body>
+</html>
